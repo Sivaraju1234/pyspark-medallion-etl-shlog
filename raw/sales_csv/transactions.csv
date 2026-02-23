@@ -1,0 +1,7 @@
+transaction_id,user_id,product,category,amount,transaction_date,city
+1,101,Mobile,Electronics,15000,2024-12-01,Bangalore
+2,102,Laptop,Electronics,55000,2024-12-01,Hyderabad
+3,101,Headphones,Electronics,2000,2024-12-02,Bangalore
+4,103,Chair,Furniture,3000,2024-12-02,Chennai
+5,104,Table,Furniture,7000,2024-12-03,Bangalore
+6,102,Mouse,Electronics,800,2024-12-03,Hyderabad
